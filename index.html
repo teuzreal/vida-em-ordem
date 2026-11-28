@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101411">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Vida em Ordem">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Vida em Ordem</title>
+<style>
+:root{color-scheme:dark;--bg:#0b0f0d;--panel:#141b17;--panel2:#1b241e;--line:#29352d;--text:#edf4ee;--muted:#93a198;--green:#8ee0a5;--green2:#244b32;--red:#ff8989;--yellow:#f2ce78;--radius:20px}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#18251c 0,#0b0f0d 48%);color:var(--text);font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:env(safe-area-inset-top) 0 calc(86px + env(safe-area-inset-bottom));}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{max-width:760px;margin:auto;padding:20px 16px 28px}.top{display:flex;justify-content:space-between;align-items:center;margin:8px 2px 24px}.brand{display:flex;gap:11px;align-items:center}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,#a0efb3,#387a4b);display:grid;place-items:center;color:#0c1a10;font-weight:900;font-size:21px;box-shadow:0 8px 25px #5ac77b25}.brand h1{font-size:18px;margin:0;letter-spacing:-.4px}.brand p{margin:3px 0 0;color:var(--muted);font-size:12px}.iconbtn{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:13px;padding:10px 12px}.eyebrow{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1.3px;font-weight:700}.hero{background:linear-gradient(135deg,#1d3525,#142119 72%);border:1px solid #34523b;border-radius:25px;padding:21px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:190px;height:190px;border-radius:50%;right:-75px;top:-95px;background:#8ee0a511}.hero .amount{font-size:34px;font-weight:750;letter-spacing:-1.3px;margin:8px 0 4px}.hero small{color:#b4c9b8}.hero-row{display:flex;justify-content:space-between;align-items:end;gap:10px}.pill{border:1px solid #496b50;background:#1b3a25;color:#c8f4d1;padding:7px 10px;border-radius:99px;font-size:11px;white-space:nowrap}.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 22px}.stat,.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px}.stat span{display:block;color:var(--muted);font-size:12px}.stat strong{display:block;font-size:19px;margin-top:7px}.positive{color:var(--green)}.negative{color:var(--red)}.section-head{display:flex;justify-content:space-between;align-items:center;margin:22px 2px 11px}.section-head h2{font-size:16px;margin:0}.linkbtn{background:none;border:0;color:var(--green);font-size:12px;font-weight:700}.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.quick button{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:13px 4px;color:var(--text);font-size:11px}.quick b{display:block;font-size:21px;margin-bottom:7px;color:var(--green)}.item{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}.item:last-child{border:0}.item strong{font-size:13px}.item small{display:block;color:var(--muted);font-size:11px;margin-top:4px}.item .val{font-weight:700;white-space:nowrap}.empty{color:var(--muted);font-size:13px;padding:12px 0}.nav{position:fixed;bottom:0;left:0;right:0;padding:9px 8px calc(9px + env(safe-area-inset-bottom));background:#0d130fee;backdrop-filter:blur(18px);border-top:1px solid var(--line);display:flex;justify-content:center;z-index:5}.navin{width:min(760px,100%);display:grid;grid-template-columns:repeat(5,1fr);gap:3px}.nav button{background:none;border:0;color:var(--muted);font-size:10px;padding:6px 1px;border-radius:12px}.nav button span{display:block;font-size:19px;margin-bottom:4px}.nav button.active{color:var(--green);background:#1c2b21}.page{display:none}.page.active{display:block}.page-title{font-size:25px;letter-spacing:-.7px;margin:8px 0 4px}.sub{color:var(--muted);font-size:13px;margin:0 0 18px}.btn{border:0;border-radius:13px;background:var(--green);color:#102016;padding:12px 15px;font-weight:750}.btn.secondary{background:var(--panel2);color:var(--text);border:1px solid var(--line)}.btn.danger{background:#452323;color:#ffc4c4}.btn.small{padding:8px 11px;font-size:12px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.field{display:flex;flex-direction:column;gap:6px;margin:9px 0}.field.full{grid-column:1/-1}.field label{font-size:11px;color:var(--muted);font-weight:700}.field input,.field select,.field textarea{width:100%;background:#0d130f;border:1px solid var(--line);border-radius:12px;color:var(--text);padding:12px;outline:none}.field input:focus,.field select:focus{border-color:#78c88d}.field textarea{min-height:76px}.modal{display:none;position:fixed;inset:0;background:#000b;z-index:10;align-items:end;justify-content:center}.modal.open{display:flex}.sheet{width:min(760px,100%);max-height:90vh;overflow:auto;background:#111914;border:1px solid var(--line);border-radius:24px 24px 0 0;padding:20px 18px calc(22px + env(safe-area-inset-bottom))}.sheethead{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.sheethead h3{margin:0}.progress{height:8px;background:#26332a;border-radius:99px;overflow:hidden}.progress i{display:block;height:100%;background:var(--green);border-radius:99px}.muted{color:var(--muted)}.tag{font-size:10px;border-radius:99px;padding:5px 8px;background:#27352b;color:#c6e9ce}.tag.warn{background:#41371f;color:#f6dc98}.tag.red{background:#422626;color:#ffc1c1}.goal{padding:13px 0;border-bottom:1px solid var(--line)}.goal:last-child{border:0}.checkrow{display:flex;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}.checkrow input{accent-color:#8ee0a5;width:18px;height:18px}.weekgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.day{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:12px}.day h3{margin:0 0 9px;font-size:13px}.event{font-size:11px;color:#c4d5c8;padding:7px 8px;border-radius:9px;background:#1e2b22;margin:5px 0}.notice{background:#242719;border:1px solid #4c482c;border-radius:14px;padding:12px;color:#e9dda9;font-size:12px;line-height:1.5}.fine{font-size:11px;color:var(--muted);line-height:1.5}hr{border:0;border-top:1px solid var(--line);margin:14px 0}
+@media(min-width:600px){.wrap{padding:28px 24px}.weekgrid{grid-template-columns:repeat(3,1fr)}.modal{align-items:center}.sheet{border-radius:24px;max-height:85vh}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><div class="brand"><div class="logo">V</div><div><h1>Vida em Ordem</h1><p>Seu espaço. Seu ritmo. Seu progresso.</p></div></div><button class="iconbtn" onclick="exportData()" aria-label="Fazer backup">↥</button></header>
+
+<section id="home" class="page active">
+  <div class="hero"><div class="eyebrow">Saldo registrado</div><div class="hero-row"><div><div class="amount" id="balance">R$ 0,00</div><small>Entradas menos saídas registradas</small></div><span class="pill" id="monthLabel">Novembro 2026</span></div></div>
+  <div class="stats"><div class="stat"><span>Entradas no mês</span><strong class="positive" id="incomeMonth">R$ 0,00</strong></div><div class="stat"><span>Saídas no mês</span><strong id="expenseMonth">R$ 0,00</strong></div></div>
+  <div class="section-head"><h2>Acesso rápido</h2></div>
+  <div class="quick"><button onclick="openModal('transaction')"><b>＋</b>Movimentação</button><button onclick="openModal('debt')"><b>↗</b>Registrar dívida</button><button onclick="openModal('task')"><b>✓</b>Nova tarefa</button><button onclick="openModal('goal')"><b>◎</b>Nova meta</button></div>
+  <div class="section-head"><h2>Próximas faturas</h2><button class="linkbtn" onclick="showPage('finance')">Ver tudo</button></div><div class="card" id="homeBills"></div>
+  <div class="section-head"><h2>Agenda de hoje</h2><button class="linkbtn" onclick="showPage('routine')">Abrir rotina</button></div><div class="card" id="todayAgenda"></div>
+  <div class="section-head"><h2>Movimentações recentes</h2><button class="linkbtn" onclick="showPage('finance')">Ver histórico</button></div><div class="card" id="recent"></div>
+</section>
+
+<section id="finance" class="page">
+  <h2 class="page-title">Finanças</h2><p class="sub">Veja para onde seu dinheiro está indo.</p>
+  <div class="stats"><div class="stat"><span>Saldo registrado</span><strong id="finBalance">R$ 0,00</strong></div><div class="stat"><span>Reserva</span><strong class="positive" id="savingsTotal">R$ 0,00</strong></div></div>
+  <div class="section-head"><h2>Cartões e faturas</h2><button class="linkbtn" onclick="openModal('bill')">＋ Adicionar</button></div><div class="card" id="bills"></div>
+  <div class="section-head"><h2>Dinheiro a receber</h2><button class="linkbtn" onclick="openModal('debt')">＋ Registrar</button></div><div class="card" id="debts"></div>
+  <div class="section-head"><h2>Movimentações</h2><button class="linkbtn" onclick="openModal('transaction')">＋ Lançar</button></div><div class="card" id="transactions"></div>
+  <div class="actions"><button class="btn secondary small" onclick="openModal('transaction')">＋ Entrada ou saída</button><button class="btn secondary small" onclick="openModal('saving')">＋ Guardar dinheiro</button></div>
+</section>
+
+<section id="routine" class="page">
+  <h2 class="page-title">Minha rotina</h2><p class="sub">Uma semana organizada, mas flexível.</p>
+  <div class="card"><div class="section-head" style="margin-top:0"><h2>Seus compromissos fixos</h2><button class="linkbtn" onclick="openModal('schedule')">Editar</button></div><div id="fixedSchedule"></div></div>
+  <div class="section-head"><h2>Semana</h2><button class="linkbtn" onclick="openModal('task')">＋ Tarefa</button></div><div class="weekgrid" id="week"></div>
+  <div class="section-head"><h2>Lista de tarefas</h2></div><div class="card" id="tasks"></div>
+</section>
+
+<section id="goals" class="page">
+  <h2 class="page-title">Metas & hábitos</h2><p class="sub">Pequenos passos também são progresso.</p>
+  <div class="section-head"><h2>Minhas metas</h2><button class="linkbtn" onclick="openModal('goal')">＋ Nova meta</button></div><div class="card" id="goalsList"></div>
+  <div class="section-head"><h2>Hábitos da semana</h2><button class="linkbtn" onclick="resetHabits()">Reiniciar</button></div><div class="card" id="habits"></div>
+</section>
+
+<section id="settings" class="page">
+  <h2 class="page-title">Ajustes</h2><p class="sub">Personalize e cuide dos seus dados.</p>
+  <div class="card">
+    <div class="section-head" style="margin-top:0"><h2>Seu perfil financeiro</h2><button class="linkbtn" onclick="openModal('profile')">Editar</button></div>
+    <div id="profileSummary"></div>
+  </div>
+  <div class="section-head"><h2>Dados e segurança</h2></div>
+  <div class="card"><p class="fine">Seus dados ficam armazenados neste navegador/dispositivo. Não existe conta online nem sincronização automática nesta versão. Faça backups regularmente.</p><div class="actions"><button class="btn" onclick="exportData()">Exportar backup</button><button class="btn secondary" onclick="document.getElementById('importFile').click()">Importar backup</button><input id="importFile" type="file" accept="application/json" hidden onchange="importData(event)"></div><button class="btn danger small" onclick="clearData()">Apagar todos os dados</button></div>
+  <div class="section-head"><h2>Sobre o aplicativo</h2></div><div class="card"><strong>Vida em Ordem · versão 1.0</strong><p class="fine">Planejador pessoal e financeiro. Valores e lançamentos são informados manualmente; o aplicativo não acessa seu banco nem seu cartão.</p></div>
+</section>
+</div>
+
+<nav class="nav"><div class="navin">
+<button class="active" data-page="home" onclick="showPage('home')"><span>⌂</span>Início</button>
+<button data-page="finance" onclick="showPage('finance')"><span>◫</span>Finanças</button>
+<button data-page="routine" onclick="showPage('routine')"><span>▦</span>Rotina</button>
+<button data-page="goals" onclick="showPage('goals')"><span>◎</span>Metas</button>
+<button data-page="settings" onclick="showPage('settings')"><span>⚙</span>Ajustes</button>
+</div></nav>
+
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="sheet"><div class="sheethead"><h3 id="modalTitle">Adicionar</h3><button class="iconbtn" onclick="closeModal()">✕</button></div><div id="modalBody"></div></div></div>
+
+<script>
+const KEY='vida-em-ordem-v1';
+const brl=n=>Number(n||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const today=()=>new Date().toISOString().slice(0,10);
+const uid=()=>Math.random().toString(36).slice(2,10);
+const defaultData={
+ profile:{hourly:7.37,hours:4,days:5,paydays:'5 e 20',work:'Manhã',gym:'À tarde',monthlyNet:0},
+ transactions:[],
+ bills:[
+  {id:'b1',name:'Fatura atual',amount:517,date:'2026-12-18',status:'Pendente',note:'Valor informado pelo usuário'},
+  {id:'b2',name:'Fatura de janeiro',amount:80,date:'2027-01-18',status:'Prevista',note:'Valor informado pelo usuário'},
+  {id:'b3',name:'Fatura de fevereiro',amount:10,date:'2027-02-18',status:'Prevista',note:'Valor informado pelo usuário'},
+  {id:'b4',name:'Fatura de março',amount:10,date:'2027-03-18',status:'Prevista',note:'Valor informado pelo usuário'}
+ ],
+ debts:[
+  {id:'d1',person:'Pai',amount:107,kind:'A receber / uso do cartão',status:'Pendente',note:'Valor informado pelo usuário'},
+  {id:'d2',person:'Riquelme',amount:40,kind:'Empréstimo do saldo',status:'Pendente',note:'Devolver para direcionar à fatura'},
+  {id:'d3',person:'Weslley',amount:10,kind:'Empréstimo do saldo',status:'Pendente',note:'Devolver para direcionar à fatura'}
+ ],
+ goals:[{id:'g1',name:'Primeiros R$ 1.000 guardados',target:1000,current:0}],
+ tasks:[],savings:0,
+ schedule:{work:'Manhã (4h)',gym:'À tarde',workdays:'Segunda a sexta',gymdays:'Segunda, terça, quinta e sexta'},
+ habits:['Acordar no horário planejado','Arrumar a cama','Cumprir o trabalho','Treinar ou fazer atividade física','Estudar ou desenvolver uma habilidade','Evitar compras desnecessárias','Organizar minhas coisas','Dormir no horário planejado'],habitChecks:{}
+};
+let data=load();
+function load(){try{return {...structuredClone(defaultData),...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch(e){return structuredClone(defaultData)}}
+function save(){localStorage.setItem(KEY,JSON.stringify(data));render()}
+function money(n){return brl(n)}
+function monthKey(d){return (d||today()).slice(0,7)}
+function monthName(d){return new Date((d||today())+'T12:00:00').toLocaleDateString('pt-BR',{month:'long',year:'numeric'})}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function showPage(id){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id===id));document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x.dataset.page===id));window.scrollTo(0,0);render()}
+function rows(items,empty='Nada registrado ainda.'){return items.length?items.join(''): `<div class="empty">${empty}</div>`}
+function item(title,sub,val,cls=''){return `<div class="item"><div><strong>${esc(title)}</strong><small>${esc(sub||'')}</small></div><div class="val ${cls}">${val}</div></div>`}
+function render(){
+ const now=today(),mk=monthKey(now);
+ const ins=data.transactions.filter(t=>t.type==='Entrada'&&monthKey(t.date)===mk).reduce((a,t)=>a+t.amount,0);
+ const outs=data.transactions.filter(t=>t.type==='Saída'&&monthKey(t.date)===mk).reduce((a,t)=>a+t.amount,0);
+ const balance=data.transactions.reduce((a,t)=>a+(t.type==='Entrada'?t.amount:-t.amount),0);
+ document.getElementById('balance').textContent=money(balance);document.getElementById('monthLabel').textContent=monthName(now);
+ document.getElementById('incomeMonth').textContent=money(ins);document.getElementById('expenseMonth').textContent=money(outs);
+ document.getElementById('finBalance').textContent=money(balance);document.getElementById('savingsTotal').textContent=money(data.savings);
+ const billHtml=rows([...data.bills].sort((a,b)=>a.date.localeCompare(b.date)).map(b=>item(b.name,new Date(b.date+'T12:00:00').toLocaleDateString('pt-BR')+' · '+b.status,money(b.amount),b.status==='Paga'?'positive':''));
+ document.getElementById('bills').innerHTML=billHtml;document.getElementById('homeBills').innerHTML=billHtml;
+ document.getElementById('debts').innerHTML=rows(data.debts.map(d=>item(d.person,d.kind+' · '+d.status,money(d.amount),d.status==='Recebido'?'positive':'negative')));
+ const tx=[...data.transactions].sort((a,b)=>b.date.localeCompare(a.date));
+ document.getElementById('transactions').innerHTML=rows(tx.map(t=>item(t.description,t.type+' · '+new Date(t.date+'T12:00:00').toLocaleDateString('pt-BR'),(t.type==='Entrada'?'+ ':'− ')+money(t.amount),t.type==='Entrada'?'positive':'')));
+ document.getElementById('recent').innerHTML=rows(tx.slice(0,4).map(t=>item(t.description,t.type+' · '+t.category,(t.type==='Entrada'?'+ ':'− ')+money(t.amount),t.type==='Entrada'?'positive':'')));
+ const sch=data.schedule;
+ document.getElementById('fixedSchedule').innerHTML=item('Trabalho',sch.work+' · '+sch.workdays,'☀️')+item('Academia',sch.gym+' · '+sch.gymdays,'🏋️');
+ const days=['Segunda','Terça','Quarta','Quinta','Sexta','Sábado','Domingo'];
+ const gymDays=sch.gymdays.toLowerCase();
+ document.getElementById('week').innerHTML=days.map((d,i)=>`<div class="day"><h3>${d}</h3><div class="event">☀️ Trabalho · ${i<5?'Manhã':'Folga'}</div>${gymDays.includes(d.toLowerCase())?'<div class="event">🏋️ Academia · Tarde</div>':''}<div class="event">${i===6?'Planejar a semana':i===5?'Organização e lazer':i===2?'Estudos e tarefas':'Tempo pessoal'}</div></div>`).join('');
+ document.getElementById('tasks').innerHTML=rows(data.tasks.map((t,i)=>`<div class="checkrow"><input type="checkbox" ${t.done?'checked':''} onchange="toggleTask('${t.id}')"><div style="flex:1"><strong>${esc(t.name)}</strong><small class="muted">${esc(t.day||'Sem dia')} · ${esc(t.time||'')}</small></div><button class="linkbtn" onclick="deleteItem('tasks','${t.id}')">Excluir</button></div>`));
+ document.getElementById('goalsList').innerHTML=rows(data.goals.map(g=>`<div class="goal"><div style="display:flex;justify-content:space-between;gap:8px"><strong>${esc(g.name)}</strong><strong>${money(g.current)} / ${money(g.target)}</strong></div><div class="progress" style="margin:10px 0"><i style="width:${Math.min(100,g.current/g.target*100||0)}%"></i></div><button class="linkbtn" onclick="addToGoal('${g.id}')">＋ Adicionar progresso</button> <button class="linkbtn" onclick="deleteItem('goals','${g.id}')">Excluir</button></div>`));
+ document.getElementById('habits').innerHTML=data.habits.map((h,i)=>`<div class="checkrow"><input type="checkbox" ${data.habitChecks[i]?'checked':''} onchange="toggleHabit(${i})"><span>${esc(h)}</span></div>`).join('');
+ document.getElementById('profileSummary').innerHTML=item('Valor por hora','Renda bruta estimada: '+money(data.profile.hourly*data.profile.hours*data.profile.days*52/12),money(data.profile.hourly)+'/h')+item('Jornada',data.profile.hours+'h por dia · '+data.profile.days+' dias por semana',data.profile.work)+item('Pagamento','Quinzenal · dias '+data.profile.paydays,'Dia 5 e 20')+item('Academia','Período habitual',data.profile.gym);
+ document.getElementById('todayAgenda').innerHTML=item('Trabalho','Período da manhã','☀️')+item('Academia','Período da tarde','🏋️');
+}
+function openModal(type){
+ const modal=document.getElementById('modal'),body=document.getElementById('modalBody'),title=document.getElementById('modalTitle');
+ const field=(label,name,placeholder='',type='text',value='')=>`<div class="field"><label>${label}</label><input name="${name}" type="${type}" placeholder="${placeholder}" value="${esc(value)}" required></div>`;
+ let form='';
+ const titles={transaction:'Nova movimentação',bill:'Adicionar fatura',debt:'Registrar dinheiro a receber',task:'Nova tarefa',goal:'Nova meta',saving:'Guardar dinheiro',schedule:'Editar rotina fixa',profile:'Editar perfil'};
+ title.textContent=titles[type]||'Adicionar';
+ if(type==='transaction')form=`<form onsubmit="submitForm(event,'transaction')"><div class="formgrid">${field('Descrição','description','Ex.: salário, lanche')}${field('Valor (R$)','amount','0,00','number')}<div class="field"><label>Tipo</label><select name="kind"><option>Saída</option><option>Entrada</option></select></div><div class="field"><label>Categoria</label><select name="category"><option>Salário</option><option>Alimentação</option><option>Delivery</option><option>Doces</option><option>Transporte</option><option>Academia</option><option>Lazer</option><option>Compras</option><option>Reserva</option><option>Outros</option></select></div>${field('Data','date','','date',today())}</div><button class="btn" style="width:100%">Salvar movimentação</button></form>`;
+ if(type==='bill')form=`<form onsubmit="submitForm(event,'bill')"><div class="formgrid">${field('Nome','name','Ex.: Cartão principal')}${field('Valor (R$)','amount','0,00','number')}${field('Vencimento','date','','date')}<div class="field"><label>Status</label><select name="status"><option>Pendente</option><option>Prevista</option><option>Paga</option></select></div></div><button class="btn" style="width:100%">Salvar fatura</button></form>`;
+ if(type==='debt')form=`<form onsubmit="submitForm(event,'debt')"><div class="formgrid">${field('Pessoa','person','Nome')}${field('Valor (R$)','amount','0,00','number')}<div class="field full"><label>Descrição</label><input name="kind" placeholder="Ex.: empréstimo, compra no cartão"></div></div><button class="btn" style="width:100%">Salvar</button></form>`;
+ if(type==='task')form=`<form onsubmit="submitForm(event,'task')"><div class="formgrid">${field('Tarefa','name','Ex.: estudar inglês')}<div class="field"><label>Dia</label><select name="day"><option>Segunda</option><option>Terça</option><option>Quarta</option><option>Quinta</option><option>Sexta</option><option>Sábado</option><option>Domingo</option></select></div>${field('Horário (opcional)','time','Ex.: 19:00')}</div><button class="btn" style="width:100%">Adicionar tarefa</button></form>`;
+ if(type==='goal')form=`<form onsubmit="submitForm(event,'goal')"><div class="formgrid">${field('Nome da meta','name','Ex.: Reserva de emergência')}${field('Valor desejado (R$)','target','1000','number')}</div><button class="btn" style="width:100%">Criar meta</button></form>`;
+ if(type==='saving')form=`<form onsubmit="submitForm(event,'saving')"><div class="formgrid">${field('Valor guardado (R$)','amount','0,00','number')}</div><button class="btn" style="width:100%">Registrar economia</button></form>`;
+ if(type==='schedule')form=`<form onsubmit="submitForm(event,'schedule')"><div class="formgrid">${field('Trabalho','work','Manhã (4h)', 'text',data.schedule.work)}${field('Dias de trabalho','workdays','Segunda a sexta','text',data.schedule.workdays)}${field('Academia','gym','À tarde','text',data.schedule.gym)}${field('Dias de academia','gymdays','Segunda, terça, quinta e sexta','text',data.schedule.gymdays)}</div><button class="btn" style="width:100%">Salvar rotina</button></form>`;
+ if(type==='profile')form=`<form onsubmit="submitForm(event,'profile')"><div class="formgrid">${field('Valor por hora (R$)','hourly','7,37','number',data.profile.hourly)}${field('Horas por dia','hours','4','number',data.profile.hours)}${field('Dias por semana','days','5','number',data.profile.days)}${field('Dias de pagamento','paydays','5 e 20','text',data.profile.paydays)}${field('Renda líquida mensal (se souber)','monthlyNet','0','number',data.profile.monthlyNet)}</div><button class="btn" style="width:100%">Salvar perfil</button></form>`;
+ body.innerHTML=form;modal.classList.add('open');
+}
+function closeModal(){document.getElementById('modal').classList.remove('open')}
+function submitForm(e,type){e.preventDefault();const f=Object.fromEntries(new FormData(e.target));const n=k=>Number(f[k]||0);
+ if(type==='transaction')data.transactions.push({id:uid(),description:f.description,amount:n('amount'),type:f.kind,category:f.category,date:f.date});
+ if(type==='bill')data.bills.push({id:uid(),name:f.name,amount:n('amount'),date:f.date,status:f.status});
+ if(type==='debt')data.debts.push({id:uid(),person:f.person,amount:n('amount'),kind:f.kind||'A receber',status:'Pendente'});
+ if(type==='task')data.tasks.push({id:uid(),name:f.name,day:f.day,time:f.time,done:false});
+ if(type==='goal')data.goals.push({id:uid(),name:f.name,target:n('target'),current:0});
+ if(type==='saving'){data.savings+=n('amount');data.transactions.push({id:uid(),description:'Dinheiro guardado',amount:n('amount'),type:'Saída',category:'Reserva',date:today()})}
+ if(type==='schedule')data.schedule={work:f.work,workdays:f.workdays,gym:f.gym,gymdays:f.gymdays};
+ if(type==='profile')data.profile={...data.profile,hourly:n('hourly'),hours:n('hours'),days:n('days'),paydays:f.paydays,monthlyNet:n('monthlyNet')};
+ closeModal();save();
+}
+function deleteItem(list,id){if(confirm('Excluir este registro?')){data[list]=data[list].filter(x=>x.id!==id);save()}}
+function toggleTask(id){const t=data.tasks.find(x=>x.id===id);if(t)t.done=!t.done;save()}
+function toggleHabit(i){data.habitChecks[i]=!data.habitChecks[i];save()}
+function resetHabits(){data.habitChecks={};save()}
+function addToGoal(id){const g=data.goals.find(x=>x.id===id);if(!g)return;const v=Number(prompt('Quanto deseja adicionar à meta? (R$)'));if(v>0)g.current+=v;save()}
+function exportData(){const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='vida-em-ordem-backup.json';a.click();URL.revokeObjectURL(a.href)}
+function importData(e){const file=e.target.files[0];if(!file)return;const r=new FileReader();r.onload=()=>{try{data={...structuredClone(defaultData),...JSON.parse(r.result)};save();alert('Backup importado!')}catch(err){alert('Arquivo inválido.')}};r.readAsText(file);e.target.value=''}
+function clearData(){if(confirm('Isso apagará todos os registros deste dispositivo. Tem certeza?')){localStorage.removeItem(KEY);data=structuredClone(defaultData);save()}}
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+render();
+</script>
+</body></html>
